@@ -1,0 +1,37 @@
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leasePublic/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Log]/
+
+# Visual Studio 2015/2017/2019/2022 cache directory
+.vs/
+
+# JSON Database storage (persisted database files should not be version controlled)
+App_Data/
+src/ClientAbcPharmacy.WebApi/App_Data/
+medicines.json
+sales.json
+
+# Rider/Resharper/VS Code files
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
